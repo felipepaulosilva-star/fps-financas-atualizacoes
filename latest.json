@@ -1,15 +1,15 @@
 {
-  "version": "0.6.6",
-  "notes": "Contas a pagar: botão para ajustar contas repetidas e pagamentos contados duas vezes.",
-  "pub_date": "2026-12-28T21:23:17.093Z",
+  "version": "0.7.0",
+  "notes": "Visual novo: menu com ícones, ícones coloridos dos bancos e dos tipos de bem, cores e cartões renovados.",
+  "pub_date": "2026-12-28T21:57:04.272Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSDlIU2M4MWovTTlaOGt1Ly85K2w4NUVpejJDUlZMMkxSSk1pZWRyZ3FjNm1xNGgyTHJsUTBra0tSeXRjV1VMbkZiZ0ZMSWJTZjN1emQvNkZQTSt5a1c5aE83QnZ1dmdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDkyOTYxCWZpbGU6RlBTIEZpbmFuw6dhc18wLjYuNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC42LjYKcFZ3Z3hMRitPN29uRmFCV3hLeG4xZ1IrUTlXWHVJUm50N25JYW5mN0VSanBpS3BPZmNKS1VpVUJRMHE0bmJtRHFJdHdHRFZMKzNGUzQ2K2lzK21tQWc9PQo=",
-      "url": "https://raw.githubusercontent.com/felipepaulosilva-star/fps-financas-atualizacoes/main/v0.6.6/FPS-Financas_0.6.6_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSDlIU2M4MWovTTUvYi93UzRRNGFYY215L3M4NnV2U2Jpb2xrK3lod0l2dCszRi9CZHZMREZIczlDa21WS09DUmdmZVhJRmMwMk5LY1lpUUh6RDNhQnpNZlhUQzRxSXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDk0OTk1CWZpbGU6RlBTIEZpbmFuw6dhc18wLjcuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC43LjAKLzVQVURvaHFNMVhGV3VRcDJtOWQvcVgya3FrcHRlTlNlOGwvdWtlZ3ZZOTRvTHVaN21MaHZ3azk1ZnBuMEtDK082SFBJL3psOVlMY3FyNjJ4cmxJQlE9PQo=",
+      "url": "https://raw.githubusercontent.com/felipepaulosilva-star/fps-financas-atualizacoes/main/v0.7.0/FPS-Financas_0.7.0_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSDlIU2M4MWovTStBelNVNko1ajBRbFdtMG0xZzhPcjcxMXNtVDlQK2c2My9sN2VTcTJ0Zmd5ZFJMczRPK0xBTE5OMHJOVEJXbmlwSnI1UXpMK1RsTGltTk80VEVTcFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDkyNjI4CWZpbGU6RlBTIEZpbmFuw6dhcy5hcHAudGFyLmd6CXZlcnNpb246MC42LjYKaERHUWx1aDhGVFZDVXpYVDNlYzViWjI4MkJrVTJVQitnMDU3MnZVRW5HZjI0cVNDNVBESno1YTMxUEYrdlc0UDJwR2tZQ2FSc1NVaTNGK2JnUlRCQnc9PQo=",
-      "url": "https://raw.githubusercontent.com/felipepaulosilva-star/fps-financas-atualizacoes/main/v0.6.6/FPS-Financas_0.6.6_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSDlIU2M4MWovTS9ZMmVHaVNFVDhnZDJhODFjZ3R1azh5ZnY4QStRdHBSdU02cVBMd2t5WEFESERBY1JCSUVkSitKRWZJYXZkeUdSUC90TmNBTzBKL1F3Q2VLZWRvN1FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDk0NTE3CWZpbGU6RlBTIEZpbmFuw6dhcy5hcHAudGFyLmd6CXZlcnNpb246MC43LjAKR2VHY096MXhYRlE3UlptL1dxTzJjZE9nWUtHNGdzMENoakZacEU1UDdQODZCYUE5SHE1cDFtVDltcGl2RWZxTFdQUTdoNEdrSTg4YTRyKzVRRnlLQlE9PQo=",
+      "url": "https://raw.githubusercontent.com/felipepaulosilva-star/fps-financas-atualizacoes/main/v0.7.0/FPS-Financas_0.7.0_aarch64.app.tar.gz"
     }
   }
 }
