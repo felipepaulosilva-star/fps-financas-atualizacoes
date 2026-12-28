@@ -1,15 +1,15 @@
 {
-  "version": "0.5.0",
-  "notes": "Atualização automática: a partir desta versão o FPS Finanças avisa quando há versão nova e se atualiza com um clique.",
-  "pub_date": "2026-12-24T18:42:27.006Z",
+  "version": "0.6.0",
+  "notes": "Nova aba Open Finance: conecte seus bancos pelo Pluggy Passport (grátis, uso pessoal) e os extratos chegam sozinhos, uma vez por dia.",
+  "pub_date": "2026-12-28T12:12:43.224Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSDlIU2M4MWovTTByeU5MSS85ZVpLYXYvNk1vam9hYUZrYXhSKzhOV1duaWhubE1PaGV1N0owY1N4NWVyQXdKcVNLdy9jL25YdXlJcVNFV0JCcEEyd0NQMXhWdDhKZ2dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTM3NjkxCWZpbGU6RlBTIEZpbmFuw6dhc18wLjUuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjAKQUhQN3ZxNHVEWlgvM0JSdnVGYkk3c1RYd3RvNW5kKzZOc1B5WitTYXJibEQyd0p1MXdaU3hjUktDVUtzZ2h0ajYyaGwyb0lSWXRCNjA0ajNiUWd0QVE9PQo=",
-      "url": "https://raw.githubusercontent.com/felipepaulosilva-star/fps-financas-atualizacoes/main/v0.5.0/FPS-Financas_0.5.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSDlIU2M4MWovTTJWN0lVdEVsa2wxaE1OQ1F5OFFudTFMaHBnVGRkTlBPY3dhMnJBQms5RGVialJBOGVyT1F2bFdzOWhiQjFLV2RWRU5Zd0o2b3hFb0dWOVFXWlhoZndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDU5OTE2CWZpbGU6RlBTIEZpbmFuw6dhc18wLjYuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC42LjAKZVI3aEVSOGtrWklyRms4Y3dwd1lxMFdRRDZyNGFwN0wyczR6ekFRem1mczBSYlo5SmZIWVhPc0xmZHprZUJ4WXh3SEloNytlSHpMZHJEMU05aG4vREE9PQo=",
+      "url": "https://raw.githubusercontent.com/felipepaulosilva-star/fps-financas-atualizacoes/main/v0.6.0/FPS-Financas_0.6.0_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSDlIU2M4MWovTThEc1pBcUxSSFhFUkNmbGVLN0hkV2NYWWhPVEd1OEZyWDdnYi9iR1NuYkpCTTJxNk5ad1U5NWhhbzE1Q2U4STJnZnRPUzlyMlE5ZzhJMGhTa25YcWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTM3MTk5CWZpbGU6RlBTIEZpbmFuw6dhcy5hcHAudGFyLmd6CXZlcnNpb246MC41LjAKMThrKzJLVXNiVkhYLzI0VW1JckIzK3V3VEpyMkJld1hUUUsvWDNmTGZ3KzBPM3hPdmMvMTRZVCtkMzk2eWVIN1RiNHRzcWxVRmYxNldOdnVSeVBzRFE9PQo=",
-      "url": "https://raw.githubusercontent.com/felipepaulosilva-star/fps-financas-atualizacoes/main/v0.5.0/FPS-Financas_0.5.0_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSDlIU2M4MWovTTVrN3owY0EwQjNWejE2QjNydllTVFdFRzdKbjJZeC80QjhRcXcwcUc0WlQzWFdpTVhEZ1pDanlKVCtiVndqYWJwYnAxdkF1bHdldkZ5OHc4ZEJ0blEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDU5NjI3CWZpbGU6RlBTIEZpbmFuw6dhcy5hcHAudGFyLmd6CXZlcnNpb246MC42LjAKVEY3UHFON0ZYeVRET0pMbVNwYWIrQTJDUHJzSFhIRjRiNVNIYktlQVJzM0Evb2h3NUxWSXlPdlFCVzVyeEt4WlBmRnN3Nm1ncnd6ODJpUzZSeTNvQVE9PQo=",
+      "url": "https://raw.githubusercontent.com/felipepaulosilva-star/fps-financas-atualizacoes/main/v0.6.0/FPS-Financas_0.6.0_aarch64.app.tar.gz"
     }
   }
 }
